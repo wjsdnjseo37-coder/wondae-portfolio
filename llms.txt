@@ -1,0 +1,26 @@
+# 전원대 — 개발·기획 포트폴리오
+
+> 사업·운영·투자 기획을 읽는 개발자. 기획서·IR에서 출발해 웹·모바일·AI 에이전트·관리자 콘솔까지 만들어 배포·운영합니다. 사업기획·IR 문서, 랜딩페이지, 업무용 AI 서비스, 데이터 수집·자동화 외주를 받습니다.
+
+## 할 수 있는 일
+- 웹·모바일 서비스, 관리자 콘솔, AI 챗봇·음성 비서, 데이터 수집·자동화
+- 앞단의 사업기획·IR 문서 정리 (기획서만 있어도 화면 설계서·견적서로 정리)
+- 남긴 기법: Gemini·Claude·OpenAI 교체형 구조, FastAPI·PostgreSQL, PWA·웹푸시
+
+## 진행 절차
+1. 상담(30분) → 2. 요구사항 정리와 항목별 견적 → 3. 매주 보이는 진행 링크로 확인 → 4. 오픈 및 운영 매뉴얼·점검
+
+## 주소
+- 홈: https://wjsdnjseo37-coder.github.io/wondae-portfolio/
+- 상담 신청: https://wjsdnjseo37-coder.github.io/wondae-portfolio/#contact
+- 자주 묻는 질문: https://wjsdnjseo37-coder.github.io/wondae-portfolio/#faq
+- 지금 열리는 서비스: 경력ON https://gyeongryeokon.com/ · AI 파트너 안내 https://ai-companion-site-ruby.vercel.app/ · 보험왕 https://bohomang.onrender.com/
+- 그 밖에 만든 서비스: 멍냥 관상소 · PawVoyage · 1분 쇼츠 제작기 · 문의 인박스 · 사장님 대행 AI 등 8개 구축 (무료 서버 5개는 2027-01-01 재개 예정)
+
+## 연락
+- Threads: https://www.threads.net/@wondae.dev
+- LinkedIn: https://www.linkedin.com/in/%EC%9B%90%EB%8C%80-%EC%A0%84-4bb341296/
+※ 상담 폼이 안 되면 Threads @wondae.dev 로 DM.
+
+## 이 문서에 없는 것
+- 내부 관리자 화면·계정 정보·시험 계정은 싣지 않습니다.
